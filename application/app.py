@@ -23,8 +23,8 @@ class App:
     def build_ui(self):
         self.menubar = Menu(self.root)
         self.menubar.add_command(label="S'inscire",
-                                 command=lambda: print("Inscrition"))
-        self.menubar.add_command(label="connexion", command=lambda: print("connexion"))
+                                 command=lambda: print("Inscription"))
+        self.menubar.add_command(label="coneion", command=lambda: print("cnexion"))
         self.root.config(menu=self.menubar)
 
 
