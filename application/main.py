@@ -1,5 +1,7 @@
-#Fichier principal
-import tkinter
+from app import App
+from tkinter import Tk
 import requests
 
-tkinter.Tk()
+root = Tk()
+app = App(root)
+root.mainloop()
