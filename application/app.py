@@ -1,6 +1,7 @@
 import platform
 import tkinter as tk
-from tkinter import ttk, messagebox, Tk, Menu
+from tkinter import ttk, messagebox
+from tkinter import *
 
 class App:
 
@@ -18,14 +19,41 @@ class App:
             h = int(self.root.winfo_screenheight())
             self.root.geometry(f"{w}x{h}+50+50")
 
+
+        self.current_request_type = "Maladie"
+
         self.build_ui()
     
+
+
     def build_ui(self):
+
+        #Menu navbar 
         self.menubar = Menu(self.root)
         self.menubar.add_command(label="S'inscire",
                                  command=lambda: print("Inscription"))
         self.menubar.add_command(label="Connexion", command=lambda: print("Connexion"))
         self.root.config(menu=self.menubar)
+
+        #Frame principal
+        main = ttk.Frame(self.root, padding=10)
+        main.pack(fill=BOTH, expand=True)
+
+        self.type_var = StringVar(value="Maladie")
+        type_request = ttk.Combobox(main,
+                                 textvariable=self.type_var,
+                                 values=["Maladie", "Autres"],
+                                 width=8,
+                                 state="readonly")
+        type_request.pack(side=LEFT, anchor="n", padx=(0, 8))
+
+        request = ttk.Button(main, text="Request", command=lambda: print("Appelera une fonction qui gère les différentes requête") )
+        request.pack(side=RIGHT,anchor="n", padx=(0,8))
+
+
+
+
+
 
 
 
