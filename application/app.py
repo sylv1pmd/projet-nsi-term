@@ -61,5 +61,5 @@ class App:
 #Fait en sorte que le programme se lance aussi si on le lance à partir de ce fichier
 if __name__ == "__main__":
     root = Tk()
-    App(root)
+    app = App(root)
     root.mainloop()
