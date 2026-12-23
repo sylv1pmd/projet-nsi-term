@@ -24,7 +24,7 @@ class App:
         self.menubar = Menu(self.root)
         self.menubar.add_command(label="S'inscire",
                                  command=lambda: print("Inscription"))
-        self.menubar.add_command(label="coneion", command=lambda: print("cnexion"))
+        self.menubar.add_command(label="Connexion", command=lambda: print("Connexion"))
         self.root.config(menu=self.menubar)
 
 
