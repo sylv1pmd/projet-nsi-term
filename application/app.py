@@ -88,16 +88,18 @@ class App:
     def update_frame_content(self, frame):
         self.clear_frame(frame)
 
+        if(self.type_var.get() == "Maladie"):
+            self.maladie_request()
 
         self.test_label = ttk.Label(self.request_frame, text=self.type_var.get())
         self.test_label.grid(column=1, row=0)
-        
+
         self.request = ttk.Button(self.request_frame, text="Request", command=lambda: print("Appelera une fonction qui gère les différentes requête") )
         self.request.grid(column=2, row = 0, sticky="se", padx=20, pady=20)
 
-
-
-
+    def maladie_request(self):
+        #Code pour l'update de maladie
+        pass
 
 
 
